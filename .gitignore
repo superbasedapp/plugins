@@ -1,0 +1,4 @@
+# Build artefacts of the OpenCode npm package. `npm run build` produces
+# dist/ at publish time; neither it nor node_modules/ is committed.
+node_modules/
+dist/
