@@ -17,7 +17,7 @@ in a SQLite database on your own machine.
 lifecycle hooks) that runs a binary you install separately. Nothing here
 downloads, bundles or installs a binary.
 
-Plugin version: `1.28.0` — kept in lockstep with the observer release it
+Plugin version: `1.47.0` — kept in lockstep with the observer release it
 wires.
 
 ## What's in here
@@ -202,8 +202,10 @@ OpenCode installs npm plugins with Bun at startup and caches them in
 `~/.cache/opencode/node_modules/` — there is no separate `npm install`
 step.
 
-> **Not published yet.** `@superbased/opencode-plugin` is not on npm; this
-> directory is the package source. Publishing is an operator-gated step.
+> **On npm, but it can lag.** `@superbased/opencode-plugin` is published on npm,
+> but by hand, not with every observer release, so the npm version can be older
+> than the observer you run. `npm view @superbased/opencode-plugin version` shows
+> the published version. This directory is the package source.
 
 Full detail: [opencode/README.md](opencode/README.md).
 
